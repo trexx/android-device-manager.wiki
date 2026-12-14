@@ -35,7 +35,7 @@ Open **http://localhost:5173** in Chrome or Edge. You should see the landing
 page, with sections for **Proxy**, **USB**, **Network** and **ADB server**, and
 *No devices connected* below them:
 
-![The landing page with no devices connected](https://github.com/trexx/android-device-manager/raw/af622218ce2638db4727ab69b2c1b1c23516171d/docs/images/landing.png)
+![The landing page with no devices connected](https://github.com/trexx/android-device-manager/raw/bd69fe118bf15da1827f5a5fb1637ae273d34481/docs/images/landing.png)
 
 Leave the terminal running for the rest of the tutorial.
 
@@ -65,7 +65,7 @@ fingerprint. Tick **Always allow from this computer** and tap **Allow**.
 A tab with your phone's name appears below the connection sections, and the
 **Device Info** panel opens:
 
-![Device Info for a connected phone](https://github.com/trexx/android-device-manager/raw/af622218ce2638db4727ab69b2c1b1c23516171d/docs/images/device-info.png)
+![Device Info for a connected phone](https://github.com/trexx/android-device-manager/raw/bd69fe118bf15da1827f5a5fb1637ae273d34481/docs/images/device-info.png)
 
 Notice the green dot on the device's tab: that phone is connected and ready.
 
@@ -94,14 +94,14 @@ ls /sdcard
 You'll see the folders of the phone's shared storage, such as `DCIM`,
 `Download` and `Pictures`:
 
-![The Shell panel after running a few commands](https://github.com/trexx/android-device-manager/raw/af622218ce2638db4727ab69b2c1b1c23516171d/docs/images/shell.png)
+![The Shell panel after running a few commands](https://github.com/trexx/android-device-manager/raw/bd69fe118bf15da1827f5a5fb1637ae273d34481/docs/images/shell.png)
 
 ## Step 5 — Download a file
 
 Click the **Files** tab. It opens in `/sdcard`, the folder we just listed.
 Click **Download** to open that folder:
 
-![The Files panel showing the Download folder](https://github.com/trexx/android-device-manager/raw/af622218ce2638db4727ab69b2c1b1c23516171d/docs/images/files.png)
+![The Files panel showing the Download folder](https://github.com/trexx/android-device-manager/raw/bd69fe118bf15da1827f5a5fb1637ae273d34481/docs/images/files.png)
 
 Pick any file and click its **↓** button. Chrome asks where to save it; choose a
 location and the file is copied from the phone to your computer.
@@ -121,14 +121,14 @@ app starts.
 To quiet things down, set **Min level** to **Warn**. Only warnings (yellow) and
 errors (red) remain:
 
-![The Logcat panel streaming log lines](https://github.com/trexx/android-device-manager/raw/af622218ce2638db4727ab69b2c1b1c23516171d/docs/images/logcat.png)
+![The Logcat panel streaming log lines](https://github.com/trexx/android-device-manager/raw/bd69fe118bf15da1827f5a5fb1637ae273d34481/docs/images/logcat.png)
 
 ## Step 7 — Control the screen
 
 Click the **Screen** tab and then **Start**. After a moment the phone's screen
 appears in the browser:
 
-![The Screen panel mirroring the phone](https://github.com/trexx/android-device-manager/raw/af622218ce2638db4727ab69b2c1b1c23516171d/docs/images/screen-mirror.png)
+![The Screen panel mirroring the phone](https://github.com/trexx/android-device-manager/raw/bd69fe118bf15da1827f5a5fb1637ae273d34481/docs/images/screen-mirror.png)
 
 Click **Home** — the phone goes to its home screen, and so does the picture.
 Now click on an app icon in the picture: the app opens on the phone. Click
@@ -153,7 +153,7 @@ filtered the live log, and operated the phone from its mirrored screen.
 
 Where to go next:
 
-- To manage a phone without a cable, continue with
+- To manage a phone over Wi-Fi, continue with
   [Go wireless](Go-wireless-manage-a-phone-over-Wi-Fi).
 - For specific jobs, such as installing an APK, see the
   [how-to guides](How-to-guides).

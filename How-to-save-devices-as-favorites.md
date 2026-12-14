@@ -34,14 +34,13 @@ Enter a name when asked.
 In the **Favorites** section, each entry shows its name, address and kind
 (`DIRECT` or `WIRELESS`):
 
-![The connection sections with one saved favorite](https://github.com/trexx/android-device-manager/raw/af622218ce2638db4727ab69b2c1b1c23516171d/docs/images/connection-sections.png)
+![The connection sections with one saved favorite](https://github.com/trexx/android-device-manager/raw/bd69fe118bf15da1827f5a5fb1637ae273d34481/docs/images/connection-sections.png)
 
 - **Connect** opens the device. It shows **Added** while the device is open.
 - **✎** renames the entry.
 - **✕** removes it.
 
-A wireless favorite goes through the adb server directly; you don't need to
-click **Connect to server** first.
+Clicking a wireless favorite connects to the adb server for you.
 
 A wireless device's connect port changes whenever Wireless debugging is
 restarted on the device. If **Connect** fails, remove the entry and save it
