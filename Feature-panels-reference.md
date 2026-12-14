@@ -8,7 +8,7 @@ losing the connection ends all of that device's panels.
 
 ## Device Info
 
-![Device Info panel](https://github.com/trexx/android-device-manager/raw/cdd94f4534d073116677352b64d3f63c0ec7abd0/docs/images/device-info.png)
+![Device Info panel](https://github.com/trexx/android-device-manager/raw/3a201b02493155865dbf729cdd568c74a2279f4f/docs/images/device-info.png)
 
 | Field | Source on the device |
 |---|---|
@@ -25,7 +25,7 @@ the others still load.
 
 ## Shell
 
-![Shell panel](https://github.com/trexx/android-device-manager/raw/cdd94f4534d073116677352b64d3f63c0ec7abd0/docs/images/shell.png)
+![Shell panel](https://github.com/trexx/android-device-manager/raw/3a201b02493155865dbf729cdd568c74a2279f4f/docs/images/shell.png)
 
 An interactive terminal (xterm.js) attached to a pseudo-terminal on the device,
 equivalent to `adb shell`. Supports colours, cursor movement, and the device
@@ -34,7 +34,7 @@ session per device, lasting until the device disconnects.
 
 ## Files
 
-![Files panel](https://github.com/trexx/android-device-manager/raw/cdd94f4534d073116677352b64d3f63c0ec7abd0/docs/images/files.png)
+![Files panel](https://github.com/trexx/android-device-manager/raw/3a201b02493155865dbf729cdd568c74a2279f4f/docs/images/files.png)
 
 A file browser over the ADB sync protocol.
 
@@ -53,7 +53,7 @@ Columns: name, size, permissions (octal), modification time. Directories the
 
 ## Apps
 
-![Apps panel](https://github.com/trexx/android-device-manager/raw/cdd94f4534d073116677352b64d3f63c0ec7abd0/docs/images/apps.png)
+![Apps panel](https://github.com/trexx/android-device-manager/raw/3a201b02493155865dbf729cdd568c74a2279f4f/docs/images/apps.png)
 
 | Control | Behaviour | Device command |
 |---|---|---|
@@ -73,7 +73,7 @@ status or a `Failure [...]` line from `pm` is shown as an error.
 
 ## Logcat
 
-![Logcat panel](https://github.com/trexx/android-device-manager/raw/cdd94f4534d073116677352b64d3f63c0ec7abd0/docs/images/logcat.png)
+![Logcat panel](https://github.com/trexx/android-device-manager/raw/3a201b02493155865dbf729cdd568c74a2279f4f/docs/images/logcat.png)
 
 A live stream of `logcat -v threadtime`.
 
@@ -92,7 +92,7 @@ Auto-scroll follows new lines and pauses while you scroll up.
 
 ## Screen
 
-![Screen panel](https://github.com/trexx/android-device-manager/raw/cdd94f4534d073116677352b64d3f63c0ec7abd0/docs/images/screen-mirror.png)
+![Screen panel](https://github.com/trexx/android-device-manager/raw/3a201b02493155865dbf729cdd568c74a2279f4f/docs/images/screen-mirror.png)
 
 Live screen mirroring and control using scrcpy (server 4.1, bundled with the
 app). Audio is not mirrored.

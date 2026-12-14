@@ -35,7 +35,7 @@ Open **http://localhost:5173** in Chrome or Edge. You should see the landing
 page, with sections for **Proxy**, **USB**, **Network** and **ADB server**, and
 *No devices connected* below them:
 
-![The landing page with no devices connected](https://github.com/trexx/android-device-manager/raw/cdd94f4534d073116677352b64d3f63c0ec7abd0/docs/images/landing.png)
+![The landing page with no devices connected](https://github.com/trexx/android-device-manager/raw/3a201b02493155865dbf729cdd568c74a2279f4f/docs/images/landing.png)
 
 Leave the terminal running for the rest of the tutorial.
 
@@ -65,7 +65,7 @@ fingerprint. Tick **Always allow from this computer** and tap **Allow**.
 A tab with your phone's name appears below the connection sections, and the
 **Device Info** panel opens:
 
-![Device Info for a connected phone](https://github.com/trexx/android-device-manager/raw/cdd94f4534d073116677352b64d3f63c0ec7abd0/docs/images/device-info.png)
+![Device Info for a connected phone](https://github.com/trexx/android-device-manager/raw/3a201b02493155865dbf729cdd568c74a2279f4f/docs/images/device-info.png)
 
 Notice the green dot on the device's tab: that phone is connected and ready.
 
@@ -94,14 +94,14 @@ ls /sdcard
 You'll see the folders of the phone's shared storage, such as `DCIM`,
 `Download` and `Pictures`:
 
-![The Shell panel after running a few commands](https://github.com/trexx/android-device-manager/raw/cdd94f4534d073116677352b64d3f63c0ec7abd0/docs/images/shell.png)
+![The Shell panel after running a few commands](https://github.com/trexx/android-device-manager/raw/3a201b02493155865dbf729cdd568c74a2279f4f/docs/images/shell.png)
 
 ## Step 5 — Download a file
 
 Click the **Files** tab. It opens in `/sdcard`, the folder we just listed.
 Click **Download** to open that folder:
 
-![The Files panel showing the Download folder](https://github.com/trexx/android-device-manager/raw/cdd94f4534d073116677352b64d3f63c0ec7abd0/docs/images/files.png)
+![The Files panel showing the Download folder](https://github.com/trexx/android-device-manager/raw/3a201b02493155865dbf729cdd568c74a2279f4f/docs/images/files.png)
 
 Pick any file and click its **↓** button. Chrome asks where to save it; choose a
 location and the file is copied from the phone to your computer.
@@ -121,14 +121,14 @@ app starts.
 To quiet things down, set **Min level** to **Warn**. Only warnings (yellow) and
 errors (red) remain:
 
-![The Logcat panel streaming log lines](https://github.com/trexx/android-device-manager/raw/cdd94f4534d073116677352b64d3f63c0ec7abd0/docs/images/logcat.png)
+![The Logcat panel streaming log lines](https://github.com/trexx/android-device-manager/raw/3a201b02493155865dbf729cdd568c74a2279f4f/docs/images/logcat.png)
 
 ## Step 7 — Control the screen
 
 Click the **Screen** tab and then **Start**. After a moment the phone's screen
 appears in the browser:
 
-![The Screen panel mirroring the phone](https://github.com/trexx/android-device-manager/raw/cdd94f4534d073116677352b64d3f63c0ec7abd0/docs/images/screen-mirror.png)
+![The Screen panel mirroring the phone](https://github.com/trexx/android-device-manager/raw/3a201b02493155865dbf729cdd568c74a2279f4f/docs/images/screen-mirror.png)
 
 Click **Home** — the phone goes to its home screen, and so does the picture.
 Now click on an app icon in the picture: the app opens on the phone. Click
