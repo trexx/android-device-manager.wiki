@@ -30,3 +30,7 @@ Hosting the UI and the proxy yourself.
 - [Put the app behind TLS](How-to-put-the-app-behind-TLS)
 - [Deploy on Kubernetes](How-to-deploy-on-Kubernetes)
 - [Run from source](How-to-run-from-source)
+
+## Contributing
+
+- [Update the documentation screenshots](How-to-update-the-documentation-screenshots)

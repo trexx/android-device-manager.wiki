@@ -34,7 +34,7 @@ Enter a name when asked.
 In the **Favorites** section, each entry shows its name, address and kind
 (`DIRECT` or `WIRELESS`):
 
-![The connection sections with one saved favorite](https://github.com/trexx/android-device-manager/raw/bd69fe118bf15da1827f5a5fb1637ae273d34481/docs/images/connection-sections.png)
+![The connection sections with one saved favorite](https://github.com/trexx/android-device-manager/raw/cdd94f4534d073116677352b64d3f63c0ec7abd0/docs/images/connection-sections.png)
 
 - **Connect** opens the device. It shows **Added** while the device is open.
 - **✎** renames the entry.
