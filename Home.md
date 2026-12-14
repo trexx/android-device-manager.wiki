@@ -1,1 +1,45 @@
-Welcome to the android-device-manager wiki!
+Android Device Manager lets you manage Android devices from a web browser: read
+device details, open a shell, move files, manage apps, follow logcat, and
+mirror and control the screen. It connects over USB straight from the browser,
+or over the network through a small proxy you host.
+
+The documentation is organised by what you need right now, following the
+[Diátaxis](https://diataxis.fr) approach.
+
+## Tutorials — learning by doing
+
+New here? Start with a lesson. Each one walks you through a complete, working
+session, and assumes no prior knowledge of ADB.
+
+- [Your first session: explore a phone over USB](Your-first-session-explore-a-phone-over-USB)
+- [Go wireless: manage a phone over Wi-Fi](Go-wireless-manage-a-phone-over-Wi-Fi)
+
+## How-to guides — getting a job done
+
+Directions for specific tasks, for when you already know the basics: connecting
+devices in each mode, transferring files, managing apps, reading logs,
+mirroring the screen, and hosting your own instance with Docker, behind TLS, or
+on Kubernetes.
+
+→ [All how-to guides](How-to-guides)
+
+## Reference — looking things up
+
+Exact, complete descriptions to consult while you work: every panel and
+control, browser and device requirements, the proxy's settings, endpoints and
+error codes, the Docker images, and the development setup.
+
+→ [All reference pages](Reference)
+
+## Explanation — understanding how it works
+
+Background to read away from the keyboard: how the browser, proxy and device
+fit together, why there are three connection modes, and how trust and security
+are handled.
+
+→ [All explanation pages](Explanation)
+
+## Contributing
+
+Start with the [development reference](Development-reference) and the
+[implementation notes](About-the-implementation-notes-for-contributors).
